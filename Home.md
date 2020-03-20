@@ -1,8 +1,13 @@
-# Mac环境中Jenkins的停止和启动命令
+# Mac停止和启动
 
 启动
 sudo launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
 
 停止
 sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
+
+
+# 报错处理
+1.FAILED TO establish the default connection to the WindowServer
+
 
