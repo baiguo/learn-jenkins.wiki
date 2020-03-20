@@ -15,4 +15,9 @@ sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
 
 sudo mv /Library/LaunchDaemons/org.jenkins-ci.plist /Library/LaunchAgents/org.jenkins-ci.plist
 
+### 更改下启动和停止
+sudo launchctl load /Library/LaunchAgents/org.jenkins-ci.plist
+sudo launchctl unload /Library/LaunchAgents/org.jenkins-ci.plist
+
+
 
