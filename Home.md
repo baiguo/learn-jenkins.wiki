@@ -12,6 +12,7 @@ sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
 
 ### 如果下载不下来，需要自建梯子
 sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist 
+
 sudo mv /Library/LaunchDaemons/org.jenkins-ci.plist /Library/LaunchAgents/org.jenkins-ci.plist
 
 
