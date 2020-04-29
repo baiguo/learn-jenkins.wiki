@@ -32,11 +32,13 @@ sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
  <用户名>填写你的MacOS用户名，不知道的可以在命令行使用whoami查看，不需要尖括号
  sudo vim +1 +/daemon +’s/daemon/staff/’ +/daemon +’s/daemon/<用户名> +wq org.jenkins-ci.plist
 
- 可能相应文件夹的权限
+可能相应文件夹的权限
 sudo chown -R <用户名>:staff /Users/Shared/Jenkins/
+
 sudo chown -R <用户名>:staff /var/log/jenkins/
 
- 启动Jenkins
+启动Jenkins
+
 sudo launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
 
 
